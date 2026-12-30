@@ -1,0 +1,22 @@
+0.006064653396606445 - WARNING - [logging_utils.py:setup_logging:57] - Failed to retrieve GitHub commit hash: Command '['git', 'rev-parse', 'HEAD']' returned non-zero exit status 128.
+0.006162405014038086 - INFO - [logging_utils.py:setup_logging:60] - Command-line arguments: /home/claude/vk/mamba/envs/v2/lib/verkko/scripts/launch_phasing.py False False .
+0.006187915802001953 - INFO - [logging_utils.py:setup_logging:61] - Logging to file: ./phasing.log
+0.00638270378112793 - INFO - [cluster.py:output_graph_stats:439] - Loaded a graph with 6 nodes and 4 edges avg degree 1.333333 and stdev 1.247219 max is 7.569429
+0.00684809684753418 - INFO - [cluster.py:getMedianCov:103] - Median coverage is 21.7
+0.0068738460540771484 - INFO - [cluster.py:run_clustering:539] - Will use coverage based homozygous nodes detection, cutoff: 32.55
+0.0070645809173583984 - INFO - [match_graph.py:__init__:143] - Loaded 12 out of 17 mashmap lines
+0.00710296630859375 - INFO - [match_graph.py:__init__:144] - 4 nodes have at least one used homology
+0.017351388931274414 - INFO - [match_graph.py:__init__:143] - Loaded 4 out of 9 mashmap lines
+0.017380714416503906 - INFO - [match_graph.py:__init__:144] - 4 nodes have at least one used homology
+0.01745295524597168 - INFO - [match_graph.py:__init__:208] - Loaded 4 homologies
+0.017522335052490234 - INFO - [match_graph.py:__init__:259] - Loaded match info with 4 nodes and 2 edges
+0.017607688903808594 - INFO - [cluster.py:run_clustering:566] - Loaded hic info with 5 nodes and 8 edges
+0.018067598342895508 - INFO - [cluster.py:run_clustering:570] - Distances counted
+0.018204450607299805 - INFO - [cluster.py:run_clustering:579] - Connected component with 5 nodes is: {'utig4-1', 'utig4-0', 'utig4-3', 'utig4-5', 'utig4-4'}
+0.018286466598510742 - INFO - [cluster.py:getMedianCov:103] - Median coverage is 21.7
+0.018378257751464844 - INFO - [cluster.py:create_graph_to_phase:292] - Currently 4 nodes
+0.018434524536132812 - INFO - [cluster.py:create_graph_to_phase:306] - Currently 4 in current component
+0.019227266311645508 - INFO - [cluster.py:run_clustering:615] - Seed 0 score 1624 improved over -16000000
+0.02507305145263672 - INFO - [cluster.py:run_clustering:668] - Added 0 short edges to bipartition
+0.02510976791381836 - INFO - [cluster.py:run_clustering:669] - Added short edges	[set(), set()]
+0.025171756744384766 - INFO - [cluster.py:run_clustering:679] - Phasing successfully finished

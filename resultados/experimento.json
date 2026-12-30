@@ -1,0 +1,738 @@
+{
+ "repeticiones": {
+  "n": 20,
+  "completos": 20,
+  "n50_medio": {
+   "Lecturas cortas (k=21)": 514,
+   "LA (largas y precisas)": 4527,
+   "LA + UL (ultralargas)": 10743,
+   "+ Faseo con Hi-C": 25693,
+   "+ Andamiaje con Hi-C": 40730
+  }
+ },
+ "n_barrido": 10,
+ "barrido_hic": [
+  {
+   "pares": 1000,
+   "t2t_correctos": 0.1,
+   "hamming": 5.6041600054452285
+  },
+  {
+   "pares": 3000,
+   "t2t_correctos": 2.0,
+   "hamming": 5.093581189738389
+  },
+  {
+   "pares": 10000,
+   "t2t_correctos": 3.6,
+   "hamming": 1.0377283739230223
+  },
+  {
+   "pares": 40000,
+   "t2t_correctos": 4.0,
+   "hamming": 0.0
+  }
+ ],
+ "filas": [
+  {
+   "semilla": 101,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 620,
+    "LA (largas y precisas)": 2579,
+    "LA + UL (ultralargas)": 11631,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 40643
+   }
+  },
+  {
+   "semilla": 102,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 472,
+    "LA (largas y precisas)": 4349,
+    "LA + UL (ultralargas)": 11192,
+    "+ Faseo con Hi-C": 25689,
+    "+ Andamiaje con Hi-C": 40858
+   }
+  },
+  {
+   "semilla": 103,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 523,
+    "LA (largas y precisas)": 4361,
+    "LA + UL (ultralargas)": 10987,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 39141
+   }
+  },
+  {
+   "semilla": 104,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 567,
+    "LA (largas y precisas)": 4935,
+    "LA + UL (ultralargas)": 11525,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 41082
+   }
+  },
+  {
+   "semilla": 105,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 442,
+    "LA (largas y precisas)": 4624,
+    "LA + UL (ultralargas)": 11413,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 40542
+   }
+  },
+  {
+   "semilla": 106,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 492,
+    "LA (largas y precisas)": 4697,
+    "LA + UL (ultralargas)": 10631,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 41224
+   }
+  },
+  {
+   "semilla": 107,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 550,
+    "LA (largas y precisas)": 5303,
+    "LA + UL (ultralargas)": 5610,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40894
+   }
+  },
+  {
+   "semilla": 108,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 559,
+    "LA (largas y precisas)": 4902,
+    "LA + UL (ultralargas)": 11188,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40134
+   }
+  },
+  {
+   "semilla": 109,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 514,
+    "LA (largas y precisas)": 5030,
+    "LA + UL (ultralargas)": 11414,
+    "+ Faseo con Hi-C": 25693,
+    "+ Andamiaje con Hi-C": 40037
+   }
+  },
+  {
+   "semilla": 110,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 510,
+    "LA (largas y precisas)": 4947,
+    "LA + UL (ultralargas)": 11432,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 42983
+   }
+  },
+  {
+   "semilla": 111,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 510,
+    "LA (largas y precisas)": 4325,
+    "LA + UL (ultralargas)": 11593,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40561
+   }
+  },
+  {
+   "semilla": 112,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 505,
+    "LA (largas y precisas)": 3531,
+    "LA + UL (ultralargas)": 11562,
+    "+ Faseo con Hi-C": 25687,
+    "+ Andamiaje con Hi-C": 41092
+   }
+  },
+  {
+   "semilla": 113,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 498,
+    "LA (largas y precisas)": 4821,
+    "LA + UL (ultralargas)": 6109,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 39677
+   }
+  },
+  {
+   "semilla": 114,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 471,
+    "LA (largas y precisas)": 3763,
+    "LA + UL (ultralargas)": 11540,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 40493
+   }
+  },
+  {
+   "semilla": 115,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 450,
+    "LA (largas y precisas)": 5880,
+    "LA + UL (ultralargas)": 11307,
+    "+ Faseo con Hi-C": 25685,
+    "+ Andamiaje con Hi-C": 40597
+   }
+  },
+  {
+   "semilla": 116,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 663,
+    "LA (largas y precisas)": 5974,
+    "LA + UL (ultralargas)": 11491,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 41882
+   }
+  },
+  {
+   "semilla": 117,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 590,
+    "LA (largas y precisas)": 4381,
+    "LA + UL (ultralargas)": 10938,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 40307
+   }
+  },
+  {
+   "semilla": 118,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 424,
+    "LA (largas y precisas)": 3497,
+    "LA + UL (ultralargas)": 11366,
+    "+ Faseo con Hi-C": 25693,
+    "+ Andamiaje con Hi-C": 41399
+   }
+  },
+  {
+   "semilla": 119,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 457,
+    "LA (largas y precisas)": 4089,
+    "LA + UL (ultralargas)": 10681,
+    "+ Faseo con Hi-C": 25692,
+    "+ Andamiaje con Hi-C": 40408
+   }
+  },
+  {
+   "semilla": 120,
+   "pares": 40000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 469,
+    "LA (largas y precisas)": 4551,
+    "LA + UL (ultralargas)": 11242,
+    "+ Faseo con Hi-C": 25691,
+    "+ Andamiaje con Hi-C": 40643
+   }
+  },
+  {
+   "semilla": 101,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 3.7570065141645204,
+   "n50": {
+    "Lecturas cortas (k=21)": 620,
+    "LA (largas y precisas)": 2579,
+    "LA + UL (ultralargas)": 11631,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 25695
+   }
+  },
+  {
+   "semilla": 102,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 472,
+    "LA (largas y precisas)": 4349,
+    "LA + UL (ultralargas)": 11192,
+    "+ Faseo con Hi-C": 25689,
+    "+ Andamiaje con Hi-C": 25689
+   }
+  },
+  {
+   "semilla": 103,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 12.158327109783421,
+   "n50": {
+    "Lecturas cortas (k=21)": 523,
+    "LA (largas y precisas)": 4361,
+    "LA + UL (ultralargas)": 10987,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 25694
+   }
+  },
+  {
+   "semilla": 104,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 11.700825940654635,
+   "n50": {
+    "Lecturas cortas (k=21)": 567,
+    "LA (largas y precisas)": 4935,
+    "LA + UL (ultralargas)": 11525,
+    "+ Faseo con Hi-C": 25700,
+    "+ Andamiaje con Hi-C": 25700
+   }
+  },
+  {
+   "semilla": 105,
+   "pares": 1000,
+   "t2t": 1,
+   "t2t_correctos": 0,
+   "hamming": 23.628048780487806,
+   "n50": {
+    "Lecturas cortas (k=21)": 442,
+    "LA (largas y precisas)": 4624,
+    "LA + UL (ultralargas)": 11413,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 25695
+   }
+  },
+  {
+   "semilla": 106,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 492,
+    "LA (largas y precisas)": 4697,
+    "LA + UL (ultralargas)": 10631,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 25696
+   }
+  },
+  {
+   "semilla": 107,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 4.7973917093619,
+   "n50": {
+    "Lecturas cortas (k=21)": 550,
+    "LA (largas y precisas)": 5303,
+    "LA + UL (ultralargas)": 5610,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 25696
+   }
+  },
+  {
+   "semilla": 108,
+   "pares": 1000,
+   "t2t": 1,
+   "t2t_correctos": 1,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 559,
+    "LA (largas y precisas)": 4902,
+    "LA + UL (ultralargas)": 11188,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 25700
+   }
+  },
+  {
+   "semilla": 109,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 514,
+    "LA (largas y precisas)": 5030,
+    "LA + UL (ultralargas)": 11414,
+    "+ Faseo con Hi-C": 25693,
+    "+ Andamiaje con Hi-C": 25693
+   }
+  },
+  {
+   "semilla": 110,
+   "pares": 1000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 510,
+    "LA (largas y precisas)": 4947,
+    "LA + UL (ultralargas)": 11432,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 25696
+   }
+  },
+  {
+   "semilla": 101,
+   "pares": 3000,
+   "t2t": 4,
+   "t2t_correctos": 2,
+   "hamming": 4.69625814270565,
+   "n50": {
+    "Lecturas cortas (k=21)": 620,
+    "LA (largas y precisas)": 2579,
+    "LA + UL (ultralargas)": 11631,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 40643
+   }
+  },
+  {
+   "semilla": 102,
+   "pares": 3000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 472,
+    "LA (largas y precisas)": 4349,
+    "LA + UL (ultralargas)": 11192,
+    "+ Faseo con Hi-C": 25689,
+    "+ Andamiaje con Hi-C": 40858
+   }
+  },
+  {
+   "semilla": 103,
+   "pares": 3000,
+   "t2t": 3,
+   "t2t_correctos": 1,
+   "hamming": 13.144137415982076,
+   "n50": {
+    "Lecturas cortas (k=21)": 523,
+    "LA (largas y precisas)": 4361,
+    "LA + UL (ultralargas)": 10987,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 42225
+   }
+  },
+  {
+   "semilla": 104,
+   "pares": 3000,
+   "t2t": 4,
+   "t2t_correctos": 2,
+   "hamming": 11.700825940654635,
+   "n50": {
+    "Lecturas cortas (k=21)": 567,
+    "LA (largas y precisas)": 4935,
+    "LA + UL (ultralargas)": 11525,
+    "+ Faseo con Hi-C": 25700,
+    "+ Andamiaje con Hi-C": 41086
+   }
+  },
+  {
+   "semilla": 105,
+   "pares": 3000,
+   "t2t": 3,
+   "t2t_correctos": 1,
+   "hamming": 9.870426829268293,
+   "n50": {
+    "Lecturas cortas (k=21)": 442,
+    "LA (largas y precisas)": 4624,
+    "LA + UL (ultralargas)": 11413,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 34092
+   }
+  },
+  {
+   "semilla": 106,
+   "pares": 3000,
+   "t2t": 3,
+   "t2t_correctos": 3,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 492,
+    "LA (largas y precisas)": 4697,
+    "LA + UL (ultralargas)": 10631,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 45004
+   }
+  },
+  {
+   "semilla": 107,
+   "pares": 3000,
+   "t2t": 2,
+   "t2t_correctos": 2,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 550,
+    "LA (largas y precisas)": 5303,
+    "LA + UL (ultralargas)": 5610,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 41894
+   }
+  },
+  {
+   "semilla": 108,
+   "pares": 3000,
+   "t2t": 2,
+   "t2t_correctos": 2,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 559,
+    "LA (largas y precisas)": 4902,
+    "LA + UL (ultralargas)": 11188,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40376
+   }
+  },
+  {
+   "semilla": 109,
+   "pares": 3000,
+   "t2t": 0,
+   "t2t_correctos": 0,
+   "hamming": 11.524163568773234,
+   "n50": {
+    "Lecturas cortas (k=21)": 514,
+    "LA (largas y precisas)": 5030,
+    "LA + UL (ultralargas)": 11414,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 25694
+   }
+  },
+  {
+   "semilla": 110,
+   "pares": 3000,
+   "t2t": 3,
+   "t2t_correctos": 3,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 510,
+    "LA (largas y precisas)": 4947,
+    "LA + UL (ultralargas)": 11432,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 37346
+   }
+  },
+  {
+   "semilla": 101,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 620,
+    "LA (largas y precisas)": 2579,
+    "LA + UL (ultralargas)": 11631,
+    "+ Faseo con Hi-C": 25695,
+    "+ Andamiaje con Hi-C": 40643
+   }
+  },
+  {
+   "semilla": 102,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 472,
+    "LA (largas y precisas)": 4349,
+    "LA + UL (ultralargas)": 11192,
+    "+ Faseo con Hi-C": 25689,
+    "+ Andamiaje con Hi-C": 40858
+   }
+  },
+  {
+   "semilla": 103,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 2,
+   "hamming": 0.9260642270351008,
+   "n50": {
+    "Lecturas cortas (k=21)": 523,
+    "LA (largas y precisas)": 4361,
+    "LA + UL (ultralargas)": 10987,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 39141
+   }
+  },
+  {
+   "semilla": 104,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 567,
+    "LA (largas y precisas)": 4935,
+    "LA + UL (ultralargas)": 11525,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 41082
+   }
+  },
+  {
+   "semilla": 105,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 2,
+   "hamming": 9.451219512195122,
+   "n50": {
+    "Lecturas cortas (k=21)": 442,
+    "LA (largas y precisas)": 4624,
+    "LA + UL (ultralargas)": 11413,
+    "+ Faseo con Hi-C": 25694,
+    "+ Andamiaje con Hi-C": 40542
+   }
+  },
+  {
+   "semilla": 106,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 492,
+    "LA (largas y precisas)": 4697,
+    "LA + UL (ultralargas)": 10631,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 41224
+   }
+  },
+  {
+   "semilla": 107,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 550,
+    "LA (largas y precisas)": 5303,
+    "LA + UL (ultralargas)": 5610,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40894
+   }
+  },
+  {
+   "semilla": 108,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 559,
+    "LA (largas y precisas)": 4902,
+    "LA + UL (ultralargas)": 11188,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 40134
+   }
+  },
+  {
+   "semilla": 109,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 514,
+    "LA (largas y precisas)": 5030,
+    "LA + UL (ultralargas)": 11414,
+    "+ Faseo con Hi-C": 25693,
+    "+ Andamiaje con Hi-C": 40037
+   }
+  },
+  {
+   "semilla": 110,
+   "pares": 10000,
+   "t2t": 4,
+   "t2t_correctos": 4,
+   "hamming": 0.0,
+   "n50": {
+    "Lecturas cortas (k=21)": 510,
+    "LA (largas y precisas)": 4947,
+    "LA + UL (ultralargas)": 11432,
+    "+ Faseo con Hi-C": 25696,
+    "+ Andamiaje con Hi-C": 42983
+   }
+  }
+ ]
+}

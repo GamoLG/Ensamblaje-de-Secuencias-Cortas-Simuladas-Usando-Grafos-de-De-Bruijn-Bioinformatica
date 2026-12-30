@@ -1,0 +1,14 @@
+S	utig4-0	*	LN:i:633154	RC:i:13498843	ll:f:21.3
+S	utig4-1	*	LN:i:596574	RC:i:12957587	ll:f:21.7
+S	utig4-2	*	LN:i:1740	RC:i:3480	ll:f:2.0
+S	utig4-3	*	LN:i:176612	RC:i:7557227	ll:f:42.8
+S	utig4-4	*	LN:i:633054	RC:i:13876543	ll:f:21.9
+S	utig4-5	*	LN:i:596387	RC:i:12905814	ll:f:21.6
+L	utig4-3	-	utig4-0	-	1565M
+L	utig4-3	-	utig4-4	+	1612M
+L	utig4-4	-	utig4-3	+	1612M
+L	utig4-5	-	utig4-3	-	1521M
+L	utig4-0	+	utig4-3	+	1565M
+L	utig4-1	+	utig4-3	-	1521M
+L	utig4-3	+	utig4-1	-	1521M
+L	utig4-3	+	utig4-5	+	1521M

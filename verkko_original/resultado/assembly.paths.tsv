@@ -1,0 +1,4 @@
+name	path	assignment
+haplotype1_from_utig4-0	utig4-0+,utig4-3+,utig4-1-	HAPLOTYPE1
+haplotype2_from_utig4-4	utig4-5-,utig4-3-,utig4-4+	HAPLOTYPE2
+na_unused_utig4-2	utig4-2+	NA

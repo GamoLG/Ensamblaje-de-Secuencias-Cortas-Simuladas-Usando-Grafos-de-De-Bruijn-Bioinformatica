@@ -1,0 +1,5 @@
+Genoma real: {'hap1': '2,010,800', 'hap2': '2,010,749'}
+assembly.haplotype1.fasta | haplotype1-0000001 | 2,010,799 nt | N: 0 | marcadores: {'hap1': 69997} | Hamming: 0.000 % | QV: sin errores | telómeros: True, True
+assembly.haplotype2.fasta | haplotype2-0000002 | 2,010,748 nt | N: 0 | marcadores: {'hap2': 76525} | Hamming: 0.000 % | QV: sin errores | telómeros: True, True
+Completitud: 100.00 %
+salida 0

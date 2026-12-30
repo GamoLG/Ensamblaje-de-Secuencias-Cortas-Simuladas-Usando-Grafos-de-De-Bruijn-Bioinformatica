@@ -1,0 +1,25 @@
+INSTRUCCIONES DE INSTALACIÓN Y EJECUCIÓN - MINI-VERKKO2
+=======================================================
+
+Requisitos previos:
+- Tener instalado Python 3.10 o superior.
+- Abrir una terminal (CMD, PowerShell o Git Bash) dentro de la carpeta del proyecto (mini_verkko2).
+
+
+PASO 1: Instalar requerimientos (solo la primera vez)
+-----------------------------------------------------
+Ejecutar:
+
+    python -m pip install -r requirements.txt
+
+(Si en tu terminal "pip" está en el PATH, también funciona: pip install -r requirements.txt)
+(Si "python" no responde en Windows, usa: py -m pip install -r requirements.txt)
+
+
+PASO 2: Iniciar el aplicativo (interfaz gráfica)
+------------------------------------------------
+Ejecutar:
+
+    python main.py
+
+(Si usaste "py" en el paso 1, ejecuta: py main.py)

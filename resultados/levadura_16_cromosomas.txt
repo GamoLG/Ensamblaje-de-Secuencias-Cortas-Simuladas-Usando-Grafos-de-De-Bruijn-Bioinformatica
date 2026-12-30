@@ -1,0 +1,53 @@
+[    0 s] Paso 1. Genoma diploide: 16 cromosomas x 2 haplotipos = 24,408,691 nt
+[   12 s]    41,410 lecturas LA, 7,776 UL y 1,419,060 pares Hi-C, de ambas hebras
+[  139 s] Referencia: con k=21 y sin errores quedarían 129,998 piezas, N50 338
+[  628 s] Paso 2. 594,999 bases corregidas en las lecturas LA
+[  878 s]    Grafo con k=101: 81,907 nodos (390 errores eliminados)
+[ 1413 s]    Puentes con LA: 50,273, y 5 extremos de cromosoma. 2,980 piezas, N50 431,631
+[ 1716 s]    Puentes con UL: 0, y 0 extremos. 2,980 piezas, N50 431,631
+[ 1788 s] Paso 3. Hi-C: 286,528 pares únicos. 57 nodos grandes, 30 pares homólogos, 12 componentes faseados con Kernighan-Lin
+[ 1796 s]    Rutas por haplotipo: 40 piezas, N50 746,377
+[ 1801 s] Paso 4. 7 uniones con Hi-C. 33 piezas, N50 925,031
+[ 1801 s] Paso 5. 29 de 32 cromosomas completos de telómero a telómero
+Etapa                    Piezas        N50      T2T  Completos       QV  Compl%  Hamming%  Mezclas
+Lecturas cortas (k=21)  129,998        338     0/32       0/32  sin err   87.48     0.000        0
+LA (tipo HiFi)            2,980    431,631    11/32      11/32     63.1  100.00     0.000        0
+LA + UL (tipo ONT)        2,980    431,631    11/32      11/32     63.1  100.00     0.000        0
++ Faseo con Hi-C             40    746,377    24/32      24/32  sin err   99.14     0.000        0
++ Andamiaje con Hi-C         33    925,031    29/32      29/32  sin err   99.14     0.000        0
+
+Andamios finales:
+  andamio1_haplotipo2_T2T           1,638,689 nt  origen real IV_h1    completo, con hueco, exacto base a base
+  andamio2_haplotipo1_T2T           1,532,589 nt  origen real IV_h2    completo, sin huecos, exacto base a base
+  andamio3_haplotipo1_T2T           1,265,991 nt  origen real XII_h1   completo, con hueco, exacto base a base
+  andamio4_haplotipo2_T2T           1,195,074 nt  origen real VII_h1   completo, con hueco, exacto base a base
+  andamio5_haplotipo2_T2T           1,172,926 nt  origen real XII_h2   completo, con hueco, exacto base a base
+  andamio6_haplotipo2_T2T           1,107,683 nt  origen real XV_h2    completo, con hueco, exacto base a base
+  andamio7_haplotipo1_parcial       1,094,160 nt  origen real XV_h1    incompleto, con hueco, exacto base a base
+  andamio8_haplotipo1_T2T           1,091,509 nt  origen real VII_h2   completo, sin huecos, exacto base a base
+  andamio9_haplotipo1_T2T             948,690 nt  origen real XVI_h2   completo, sin huecos, exacto base a base
+  andamio10_haplotipo2_T2T            948,666 nt  origen real XVI_h1   completo, sin huecos, exacto base a base
+  andamio11_haplotipo2_T2T            925,031 nt  origen real XIII_h1  completo, sin huecos, exacto base a base
+  andamio12_haplotipo1_T2T            925,010 nt  origen real XIII_h2  completo, sin huecos, exacto base a base
+  andamio13_haplotipo2_T2T            813,784 nt  origen real II_h1    completo, sin huecos, exacto base a base
+  andamio14_haplotipo1_T2T            813,767 nt  origen real II_h2    completo, sin huecos, exacto base a base
+  andamio15_haplotipo1_T2T            784,933 nt  origen real XIV_h1   completo, sin huecos, exacto base a base
+  andamio16_haplotipo2_T2T            784,925 nt  origen real XIV_h2   completo, sin huecos, exacto base a base
+  andamio17_haplotipo1_T2T            746,377 nt  origen real X_h2     completo, sin huecos, exacto base a base
+  andamio18_haplotipo2_parcial        726,071 nt  origen real X_h1     incompleto, sin huecos, exacto base a base
+  andamio19_haplotipo2_T2T            667,416 nt  origen real XI_h1    completo, sin huecos, exacto base a base
+  andamio20_haplotipo1_T2T            667,369 nt  origen real XI_h2    completo, sin huecos, exacto base a base
+  andamio21_haplotipo1_T2T            577,558 nt  origen real V_h2     completo, sin huecos, exacto base a base
+  andamio22_haplotipo2_T2T            577,474 nt  origen real V_h1     completo, sin huecos, exacto base a base
+  andamio23_haplotipo1_T2T            563,299 nt  origen real VIII_h2  completo, sin huecos, exacto base a base
+  andamio24_haplotipo2_T2T            563,243 nt  origen real VIII_h1  completo, sin huecos, exacto base a base
+  andamio25_haplotipo2_T2T            440,444 nt  origen real IX_h2    completo, sin huecos, exacto base a base
+  andamio26_haplotipo1_parcial        420,710 nt  origen real IX_h1    incompleto, sin huecos, exacto base a base
+  andamio27_haplotipo2_T2T            317,220 nt  origen real III_h1   completo, sin huecos, exacto base a base
+  andamio28_haplotipo1_T2T            317,208 nt  origen real III_h2   completo, sin huecos, exacto base a base
+  andamio29_haplotipo2_T2T            270,772 nt  origen real VI_h2    completo, sin huecos, exacto base a base
+  andamio30_haplotipo1_T2T            270,761 nt  origen real VI_h1    completo, sin huecos, exacto base a base
+  andamio31_haplotipo1_T2T            230,818 nt  origen real I_h1     completo, sin huecos, exacto base a base
+  andamio32_haplotipo2_T2T            230,790 nt  origen real I_h2     completo, sin huecos, exacto base a base
+  andamio33_haplotipo2_parcial          2,083 nt  origen real XII_h2   incompleto, sin huecos, con diferencias
+RAM MB 6125
